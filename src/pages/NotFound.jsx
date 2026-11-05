@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function NotFound(){return <main className="not-found section-wrap"><span className="eyebrow">404 / WRONG TURN</span><h1>This page<br/><em>isn't here.</em></h1><Link to="/" className="text-link">Back to home ↗</Link></main>}
