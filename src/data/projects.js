@@ -51,6 +51,64 @@ export const projects = [
     "Build a full-stack marketplace that separates client and freelancer workflows while combining REST APIs, JWT authentication, MongoDB, email notifications, and Socket.IO real-time communication into one application."
 },
 {
+  slug: "tradevault",
+  title: "TradeVault",
+  shortDescription:
+    "A full-stack trading journal and analytics platform that helps forex and crypto traders record trades, track performance, and evaluate their trading strategies.",
+  description:
+    "TradeVault is a full-stack trading journal designed to help traders manage their trading activities and make data-driven decisions. It supports forex and cryptocurrency markets, trade management, account tracking, performance analytics, and visual representations of trading performance.",
+  type: "Full-Stack Web Application",
+  status: "In Development",
+  liveUrl: "https://trade-vault-indol-sigma.vercel.app/",
+  repoUrl: "https://github.com/travisse00/Trade-Vault",
+  technologies: [
+    "Next.js",
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "Supabase",
+    "PostgreSQL",
+    "Prisma",
+    "Zod",
+    "Recharts"
+  ],
+  features: [
+    "User registration and authentication",
+    "Protected application routes",
+    "Trading account setup",
+    "Forex and cryptocurrency trade tracking",
+    "Long and short trade positions",
+    "Open and closed trade management",
+    "Trade entry and exit tracking",
+    "Automated profit and loss calculations",
+    "Trading strategy categorization",
+    "Trade performance analytics",
+    "Equity curve visualization",
+    "Drawdown tracking",
+    "Strategy performance breakdown",
+    "Recent trades overview",
+    "Account balance tracking",
+    "Account currency preferences",
+    "Responsive dashboard and navigation"
+  ],
+  implementation: [
+    "Next.js and React power the frontend and application architecture.",
+    "Tailwind CSS handles the application's styling and responsive interface.",
+    "Supabase provides authentication and PostgreSQL database infrastructure.",
+    "Prisma ORM manages database models, relationships, and queries.",
+    "Zod is used for data validation.",
+    "Trade calculations account for different market types and trading conditions.",
+    "Forex calculations support lot sizes and currency conversion rates.",
+    "Recharts powers performance visualizations and analytical charts.",
+    "Protected routes ensure authenticated users can access their trading data.",
+    "Dedicated API routes handle trading account operations and related business logic."
+  ],
+  problem:
+    "Traders often struggle to maintain consistent trading records, evaluate their strategies objectively, and understand their overall performance. Without proper tracking and analytics, identifying recurring mistakes and measuring progress becomes difficult.",
+  solution:
+    "Build a centralized trading journal that allows traders to record and manage their forex and cryptocurrency trades, automatically calculate trading performance, monitor account balances, and visualize important metrics to support more informed trading decisions."
+},
+{
   slug: "formchat",
   title: "FormChat",
   shortDescription:
