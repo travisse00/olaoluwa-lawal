@@ -160,6 +160,56 @@ export const projects = [
   solution:
     "Build a full-stack form platform that combines form creation, publishing, response management, and embeddable chatbot-style forms in one application, with webhook integrations extending the ability to deliver submission data to external services."
 },
+{
+  slug: "echo-trace",
+  title: "Echo-Trace",
+  shortDescription:
+    "A full-stack audio transcription application that allows users to upload audio files and convert speech into text using AI-powered transcription.",
+  description:
+    "Echo-Trace is a full-stack audio transcription application built with React, Node.js, and Express. It allows users to upload audio files, validates uploaded files on the client and server, and processes audio through the AssemblyAI API to generate text transcriptions.",
+  type: "Full-Stack Web Application",
+  status: "In Development",
+  liveUrl: "",
+  repoUrl: "",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "Multer",
+    "AssemblyAI",
+    "REST API",
+    "Fetch API"
+  ],
+  features: [
+    "Audio file selection and upload",
+    "Audio file type validation",
+    "File size validation",
+    "Client-side upload validation",
+    "Server-side upload validation",
+    "Multipart form data handling",
+    "Audio processing through AssemblyAI",
+    "AI-powered speech-to-text transcription",
+    "Backend error handling",
+    "REST API integration",
+    "Transcription result handling"
+  ],
+  implementation: [
+    "React handles the frontend interface and application state.",
+    "JavaScript manages audio selection, validation, and user interactions.",
+    "Fetch API handles communication between the frontend and backend.",
+    "FormData is used to send audio files as multipart form data.",
+    "Node.js and Express power the backend API and request handling.",
+    "Multer handles incoming audio file uploads.",
+    "Server-side validation checks uploaded file types and file sizes.",
+    "AssemblyAI processes uploaded audio files and generates text transcriptions.",
+    "Environment variables are used to protect API credentials and backend configuration."
+  ],
+  problem:
+    "Manually transcribing audio recordings is time-consuming and inefficient. Users need a simple way to convert spoken content into readable text without manually listening to and typing out entire recordings.",
+  solution:
+    "Build an audio transcription application that combines a React frontend, Express backend, file upload handling, and AssemblyAI speech recognition to automate the conversion of audio recordings into text."
+},
   {
     slug: "e-voting",
     title: "E-Voting System",
