@@ -168,7 +168,7 @@ export const projects = [
   description:
     "Echo-Trace is a full-stack audio transcription application built with React, Node.js, and Express. It allows users to upload audio files, validates uploaded files on the client and server, and processes audio through the AssemblyAI API to generate text transcriptions.",
   type: "Full-Stack Web Application",
-  status: "In Development",
+  status: "Completed and Live",
   liveUrl: "https://echo-trace-pi.vercel.app/",
   repoUrl: "https://github.com/travisse00/Echo-Trace.git",
   technologies: [
