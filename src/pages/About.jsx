@@ -30,7 +30,7 @@ export default function About() {
   usePageMeta({
     title: "About - Travisse Technologies",
     description:
-      "About Travisse Technologies and Olaoluwa Lawal - a software developer building purposeful digital products in Lagos, Nigeria.",
+      "About Travisse Technologies and Lawal Olaoluwa - a software developer building purposeful digital products in Lagos, Nigeria.",
   });
 
   return (
@@ -66,7 +66,7 @@ export default function About() {
                   decoding="async"
                 />
                 <div className="about-portrait-meta">
-                  <p className="name">Olaoluwa Lawal</p>
+                  <p className="name">Lawal Olaoluwa</p>
                   <p className="role">Software Developer / Founder, Travisse Technologies</p>
                 </div>
               </div>

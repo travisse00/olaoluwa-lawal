@@ -221,7 +221,7 @@ export default function Home() {
             <div className="about-preview-right">
               <Reveal delay={0.1}>
                 <p>
-                  Travisse Technologies is the independent practice of Olaoluwa Lawal - a software
+                  Travisse Technologies is the independent practice of Lawal Olaoluwa - a software
                   developer focused on building digital products that are useful, well-crafted, and
                   technically sound.
                 </p>
