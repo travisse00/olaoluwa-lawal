@@ -1,71 +1,81 @@
 import { ArrowUpRight, Github, Globe } from "lucide-react";
 import { Link } from "react-router-dom";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 
-const visualThemes = ["dark", "sand", "blue", "olive", "rose"];
-
-export default function ProjectCard({ project, index = 0 }) {
-  const theme = visualThemes[index % visualThemes.length];
-  const technologies = project.technologies ?? [];
+export default function ProjectCard({ project, index = 0, featured = false }) {
+  const reduce = useReducedMotion();
+  const technologies = project.technologies || [];
 
   return (
     <motion.article
-      className={`project-card project-${theme}`}
-      initial={{ opacity: 0, y: 24 }}
+      className={`project-card ${featured ? "is-featured" : ""}`}
+      initial={{ opacity: 0, y: reduce ? 0 : 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
-      transition={{ delay: index * 0.07, duration: 0.65 }}
+      transition={{ delay: reduce ? 0 : index * 0.06, duration: reduce ? 0 : 0.65, ease: [0.22, 1, 0.36, 1] }}
     >
-      <Link
-        to={`/work/${project.slug}`}
-        className="project-visual"
-        aria-label={`View ${project.title} case study`}
-      >
-        <div className="visual-top">
-          <span>{String(index + 1).padStart(2, "0")} / SELECTED WORK</span>
-          <ArrowUpRight size={19} />
+      <Link to={`/projects/${project.slug}`} className="project-card-visual" aria-label={`View ${project.title} details`}>
+        <div className="project-card-visual-top">
+          <span className="idx">{String(index + 1).padStart(2, "0")} / {project.type}</span>
+          <ArrowUpRight size={20} className="open-icon" />
         </div>
-        <div className="mock-window">
+        <div className="project-card-mock" aria-hidden="true">
           <div className="mock-bar">
             <i /><i /><i />
             <span>{project.slug}.app</span>
           </div>
-          <div className="mock-content">
-            <div className="mock-dashboard-title">
-              {project.title}
-              <span>{project.type}</span>
+          <div className="mock-body">
+            <div className="mock-kicker">{project.type}</div>
+            <div className="mock-title">{project.title}</div>
+            <div className="mock-lines">
+              <span />
+              <span />
+              <span />
             </div>
-            <div className="mock-stats"><i /><i /><i /></div>
-            <div className="mock-chart"><span /><span /><span /><span /><span /><span /><span /></div>
+            <div className="mock-blocks">
+              <span />
+              <span />
+              <span />
+            </div>
           </div>
         </div>
-        <span className="visual-index">{String(index + 1).padStart(2, "0")}</span>
+        <span className="visual-label">{project.status}</span>
       </Link>
 
-      <div className="project-meta">
-        <div>
-          <span className="eyebrow">{project.type}</span>
-          <h3>{project.title}</h3>
+      <div className="project-card-body">
+        <div className="project-card-meta">
+          <div>
+            <span className="type">{project.type}</span>
+            <h3>
+              <Link to={`/projects/${project.slug}`}>{project.title}</Link>
+            </h3>
+          </div>
+          <span className="status">{project.status}</span>
         </div>
-        <span className="project-year">{project.status}</span>
-      </div>
-      <p>{project.shortDescription}</p>
-      <div className="tag-list">
-        {technologies.slice(0, 4).map((technology) => (
-          <span key={technology}>{technology}</span>
-        ))}
-      </div>
-      <div className="project-card-links">
-        {project.liveUrl && (
-          <a href={project.liveUrl} target="_blank" rel="noreferrer" aria-label={`${project.title} live website`}>
-            <Globe size={14} /> Live site
-          </a>
-        )}
-        {project.repoUrl && (
-          <a href={project.repoUrl} target="_blank" rel="noreferrer" aria-label={`${project.title} source code`}>
-            <Github size={14} /> Source
-          </a>
-        )}
+
+        <p className="project-card-desc">{project.shortDescription}</p>
+
+        <div className="tag-list">
+          {technologies.slice(0, 4).map((tech) => (
+            <span key={tech}>{tech}</span>
+          ))}
+        </div>
+
+        <div className="project-card-actions">
+          <Link to={`/projects/${project.slug}`} className="arrow-link">
+            View project <ArrowUpRight size={14} />
+          </Link>
+          {project.liveUrl && (
+            <a href={project.liveUrl} target="_blank" rel="noreferrer" className="arrow-link">
+              <Globe size={13} /> Live
+            </a>
+          )}
+          {project.repoUrl && (
+            <a href={project.repoUrl} target="_blank" rel="noreferrer" className="arrow-link">
+              <Github size={13} /> Source
+            </a>
+          )}
+        </div>
       </div>
     </motion.article>
   );

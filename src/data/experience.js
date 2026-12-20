@@ -1,0 +1,76 @@
+export const experience = [
+  {
+    id: "travisse-technologies",
+    company: "Travisse Technologies",
+    previousName: "Doubleoo Technologies",
+    role: "Founder",
+    type: "Founder",
+    startDate: null,
+    endDate: null,
+    period: "Founder",
+    status: "Leadership",
+    description:
+      "Founded a software development venture focused on building purposeful digital products and software solutions.",
+    responsibilities: [
+      "Lead product and technical direction",
+      "Oversee software product development",
+      "Manage technical aspects of projects",
+      "Drive business and product initiatives",
+    ],
+  },
+  {
+    id: "babtech-computers",
+    company: "Babtech Computers",
+    role: "Computer Instructor",
+    type: "Employment",
+    startDate: "2026-10",
+    endDate: null,
+    period: "Oct 2026 — Present",
+    status: "Ongoing",
+    description:
+      "Teach programming and computer-related skills to beginners through practical lessons.",
+    responsibilities: [
+      "Teach JavaScript fundamentals",
+      "Teach HTML and CSS",
+      "Teach Backend technologies such as: Node.js, MongoDB...",
+      "Guide students through practical coding exercises",
+      "Teach Excel and spreadsheet fundamentals",
+    ],
+  },
+  {
+    id: "tynoc-tech",
+    company: "Tynoc Tech",
+    role: "Software Engineer Intern",
+    type: "Internship",
+    startDate: "2026-10-17",
+    endDate: "2026-11-17",
+    period: "Oct 2026 — Nov 2026",
+    status: "Completed",
+    description:
+      "Participated in a remote software engineering internship involving practical development assignments and project-based engineering experience.",
+    responsibilities: [
+      "Worked on an interactive form builder with a chatbot widget",
+      "Completed practical software engineering assignments",
+      "Worked towards production-oriented development requirements",
+      "Collaborated within a professional development environment",
+    ],
+  },
+  {
+    id: "trema",
+    company: "Trema",
+    role: "Software Developer",
+    type: "Collaborative Product Development",
+    startDate: null,
+    endDate: null,
+    period: "In development",
+    status: "In Development",
+    description:
+      "Collaborating on the development of Trema, a platform incorporating group expense management and Split Pay functionality.",
+    responsibilities: [
+      "Contribute to product development",
+      "Work on application architecture and implementation",
+      "Collaborate on technical decisions",
+      "Develop application features",
+    ],
+  },
+];
